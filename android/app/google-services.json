@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "519397578665",
+    "project_id": "mp-lab10-554f6",
+    "storage_bucket": "mp-lab10-554f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:519397578665:android:1c2e5b39c23efbff0716b8",
+        "android_client_info": {
+          "package_name": "com.example.mp_lab10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8SmHMRJURzlVVurT2NIjdUo_INdVSco0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
